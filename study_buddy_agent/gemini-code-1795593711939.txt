@@ -1,0 +1,27 @@
+study_buddy_agent/
+├── .env                          # 存放 GEMINI_API_KEY（需列入 .gitignore）
+├── .gitignore
+├── requirements.txt              # google-genai, python-dotenv（後續視需求加套件）
+├── README.md
+│
+├── data/                         # 讀書會資料與持久化狀態
+│   ├── notes/                    # 原始筆記（.md / .txt，可依主題分資料夾）
+│   │   ├── optoelectronics_basics.md
+│   │   └── agent_patterns.md
+│   ├── review_schedule.json      # 複習進度與間隔重複紀錄（由工具讀寫）
+│   └── quiz_history.json         # 作答紀錄與錯題本
+│
+├── tools/                        # 純確定性 Python 工具函式（查資料、算日期、更新進度）
+│   ├── __init__.py
+│   ├── note_tools.py             # 搜尋筆記、讀取章節、列出主題
+│   ├── schedule_tools.py         # 查詢到期複習項目、更新下次複習天數
+│   └── quiz_tools.py             # 儲存測驗結果與錯題標籤
+│
+├── agents/                       # 各階段代理與工作流模組
+│   ├── __init__.py
+│   ├── base_chat_agent.py        # 階段 1–2：工具呼叫 + 多輪對話記憶
+│   ├── coach_workflow.py         # 階段 3：出題 → 批改 → 補救（反思／檢核迴圈）
+│   ├── rag_retriever.py          # 階段 4：筆記切塊與檢索輔助
+│   └── study_group_orchestrator.py # 階段 5：出題官 + 家教 + 排程員多代理協作
+│
+└── main.py                       # 互動式 CLI 進入點（支援切換模式或重設會話）

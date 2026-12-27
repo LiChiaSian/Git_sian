@@ -1,0 +1,18 @@
+[
+  {
+    "topic": "Tool Calling",
+    "due_date": "2026-12-02",
+    "status": "已複習",
+    "last_confidence": "熟練",
+    "last_reviewed": "2026-11-25",
+    "review_count": 1
+  },
+  {
+    "topic": "工具呼叫",
+    "due_date": "2026-11-26",
+    "status": "待複習",
+    "last_confidence": "不熟",
+    "last_reviewed": "2026-11-25",
+    "review_count": 1
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "topic": "Tool Calling 與函式參數設計",
+    "due_date": "2026-11-25",
+    "status": "待複習",
+    "notes_ref": "agent_basics.md"
+  },
+  {
+    "topic": "多輪對話記憶與狀態管理",
+    "due_date": "2026-11-26",
+    "status": "排程中",
+    "notes_ref": "agent_basics.md"
+  }
+]
